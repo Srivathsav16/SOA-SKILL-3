@@ -1,0 +1,5 @@
+package com.jobportal.userregistration.security;
+
+public class SecurityConfig {
+
+}

@@ -1,0 +1,1317 @@
+!SESSION 2026-08-13 11:43:17.020 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.springframework.boot.ide.branding.springtools
+
+!ENTRY ch.qos.logback.classic 1 0 2026-08-13 11:43:19.165
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-08-13 11:44:01.007
+!MESSAGE Logback config file: C:\Users\HP\OneDrive\Documents\2024-2028\2026-2027\Odd Sem\SOA-SKILL\SKILL-3\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-08-13 11:44:01.645
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-08-13 11:44:01.645
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-08-13 11:44:02.281
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-08-13 11:44:02.281
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-08-13 11:44:09.074
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\HP'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2026-08-13 11:44:09.714
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:14.798
+!MESSAGE 11:48:14.797 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:14.863
+!MESSAGE 11:48:14.808 [Simple-Language-Server main thread] INFO  o.s.i.v.b.jdt.ls.JdtLsProjectCache - Enable classpath listener enabled = true current enablement = false
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:14.873
+!MESSAGE 11:48:14.872 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.BootJavaLanguageServerComponents - update live process tracker settings - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:14.882
+!MESSAGE 11:48:14.881 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:14.883
+!MESSAGE 11:48:14.881 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - done
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:31.279
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:31.280
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:31.280
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:31.281
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:31.838
+!MESSAGE 11:48:31.823 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - project created event: UserRegistrationSystem
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:31.940
+!MESSAGE 11:48:31.885 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: UserRegistrationSystem took ms: 43
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:32.381
+!MESSAGE 11:48:32.380 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Env var https_proxy: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.075
+!MESSAGE 11:48:34.074 [pool-3-thread-2] INFO  o.s.i.v.boot.app.RestTemplateFactory - Environment size: 52
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.076
+!MESSAGE 11:48:34.074 [pool-3-thread-2] INFO  o.s.i.v.boot.app.RestTemplateFactory - Env var https_proxy: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.077
+!MESSAGE 11:48:34.074 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Proxy URL from env: null
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:34.600
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:34.601
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:34.602
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:34.603
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.725
+!MESSAGE 11:48:34.214 [Project-Reconciler-1] INFO  o.s.i.v.boot.app.RestTemplateFactory - Environment size: 52
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.741
+!MESSAGE 11:48:34.728 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.s.StereotypeCatalogRegistry - stereotype catalog registry reset for project 'UserRegistrationSystem'
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:34.793
+!MESSAGE 11:48:34.792 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files used cached data: UserRegistrationSystem - no. of cached symbols retrieved: 1
+
+!ENTRY org.eclipse.jface 2 0 2026-08-13 11:48:35.592
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-08-13 11:48:35.592
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:36.454
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:36.455
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:36.456
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:36.456
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:36.558
+!MESSAGE 11:48:34.883 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/.settings/org.springframework.ide.eclipse.prefs]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:39.276
+!MESSAGE 11:48:39.274 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/pom.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:50.240
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:50.242
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:50.242
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:50.242
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:50.388
+!MESSAGE 11:48:50.385 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: UserRegistrationSystem - no. of files: 0
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:50.396
+!MESSAGE 11:48:50.393 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: UserRegistrationSystem took ms: 9
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:50.679
+!MESSAGE 11:48:50.658 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files done, number of symbols created: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:50.739
+!MESSAGE 11:48:50.735 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/META-INF/maven/com.jobportal/user-registration-system/pom.properties
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.214
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.215
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.216
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.217
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:53.340
+!MESSAGE 11:48:53.328 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file deleted event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/META-INF/maven/com.jobportal/user-registration-system/pom.properties, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/META-INF/maven/com.jobportal/user-registration-system/pom.xml, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/com/jobportal/userregistration/UserRegistrationSystemApplication.class, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/test-classes/com/jobportal/userregistration/UserRegistrationSystemApplicationTests.class]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.985
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.986
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.989
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:48:53.991
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:54.060
+!MESSAGE stemApplicationTests.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:59.139
+!MESSAGE 11:48:59.137 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:59.179
+!MESSAGE 11:48:59.154 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:59.345
+!MESSAGE 11:48:59.344 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:59.347
+!MESSAGE 11:48:59.346 [pool-3-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:48:59.364
+!MESSAGE 11:48:59.361 [pool-3-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:01.913
+!MESSAGE 11:48:59.704 [pool-3-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:01.914
+!MESSAGE 11:48:59.723 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:02.130
+!MESSAGE 11:49:02.129 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:02.154
+!MESSAGE 11:49:02.153 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:02.165
+!MESSAGE 11:49:02.162 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:02.419
+!MESSAGE 11:49:02.417 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:04.470
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:04.472
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:04.473
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:04.475
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:04.524
+!MESSAGE 11:49:04.523 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/com/jobportal/userregistration/UserRegistrationSystemApplication.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:05.258
+!MESSAGE 11:49:04.533 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:13.553
+!MESSAGE 11:49:13.553 [pool-3-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:13.562
+!MESSAGE 11:49:13.559 [pool-3-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:33.767
+!MESSAGE 11:49:33.764 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - project changed event: UserRegistrationSystem
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:33.775
+!MESSAGE 11:49:33.772 [pool-6-thread-1] INFO  o.s.i.v.b.j.u.SpringFactoriesIndexer - scan factories files for symbols for project: UserRegistrationSystem took ms: 8
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:33.791
+!MESSAGE 11:49:33.784 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:33.845
+!MESSAGE 11:49:33.844 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - reconciling stats - counter: 5
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:33.906
+!MESSAGE 11:49:33.904 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:35.420
+!MESSAGE 11:49:35.419 [pool-3-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:35.434
+!MESSAGE 11:49:35.429 [pool-3-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:43.762
+!MESSAGE 11:49:39.201 [pool-3-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:48.467
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:48.470
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:48.471
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:48.474
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:54.108
+!MESSAGE 11:49:48.169 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - doc save event: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:54.241
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:54.242
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:54.242
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:49:54.243
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:49:54.258
+!MESSAGE 11:49:54.257 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.527
+!MESSAGE 11:50:08.619 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.836
+!MESSAGE 11:50:09.773 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - completion request arrived: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.837
+!MESSAGE 11:50:09.774 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.838
+!MESSAGE 11:50:09.774 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.CompositeCompletionEngine - languageId = LanguageId [spring-boot-properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.957
+!MESSAGE 11:50:09.936 [pool-3-thread-3] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Completion item resolve request terminated.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:09.973
+!MESSAGE 11:50:09.970 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.CompositeCompletionEngine - languageId = LanguageId [spring-boot-properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.466
+!MESSAGE 11:50:10.465 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 12
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.580
+!MESSAGE 11:50:10.529 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.611
+!MESSAGE 11:50:10.611 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.719
+!MESSAGE 11:50:10.719 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 16
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.737
+!MESSAGE 11:50:10.736 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.750
+!MESSAGE 11:50:10.749 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.804
+!MESSAGE 11:50:10.802 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.820
+!MESSAGE 11:50:10.816 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.919
+!MESSAGE 11:50:10.896 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:10.994
+!MESSAGE 11:50:10.962 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.077
+!MESSAGE 11:50:11.076 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 24
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.280
+!MESSAGE 11:50:11.159 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.372
+!MESSAGE 11:50:11.371 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 27
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.386
+!MESSAGE 11:50:11.385 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.489
+!MESSAGE 11:50:11.488 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.520
+!MESSAGE 11:50:11.519 [pool-3-thread-3] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.591
+!MESSAGE 11:50:11.591 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 30
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.623
+!MESSAGE 11:50:11.622 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 31
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.640
+!MESSAGE 11:50:11.640 [pool-3-thread-3] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Completion item resolve request starting spring.activemq.broker-url
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:11.771
+!MESSAGE 11:50:11.746 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:15.787
+!MESSAGE 11:50:15.786 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 34
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:22.258
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:22.258
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:22.259
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:22.259
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:22.273
+!MESSAGE 11:50:19.043 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:23.435
+!MESSAGE 11:50:22.278 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:50:31.403
+!MESSAGE 11:50:27.105 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/resources/application.properties
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:31.589
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:31.590
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:31.591
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:50:31.593
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:40.987
+!MESSAGE 11:51:40.986 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:41.213
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:41.215
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:41.216
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:41.219
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.442
+!MESSAGE 11:51:41.023 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files, AST parse, chunk 0 for files: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.442
+!MESSAGE 11:51:41.274 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/entity/User.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.443
+!MESSAGE 11:51:41.440 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.443
+!MESSAGE 11:51:41.440 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.443
+!MESSAGE 11:51:41.440 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.443
+!MESSAGE 11:51:41.440 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.443
+!MESSAGE 11:51:41.440 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.554
+!MESSAGE 11:51:41.553 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:41.556
+!MESSAGE 11:51:41.556 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:51.325
+!MESSAGE 11:51:41.903 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:51.326
+!MESSAGE 11:51:51.325 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:51.327
+!MESSAGE 11:51:51.325 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:51.378
+!MESSAGE 11:51:51.377 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:53.546
+!MESSAGE 11:51:51.609 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:58.203
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:58.204
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:58.204
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:51:58.204
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:58.326
+!MESSAGE 11:51:57.980 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:51:58.751
+!MESSAGE 11:51:58.750 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:00.143
+!MESSAGE 11:52:00.142 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:03.370
+!MESSAGE 11:52:03.369 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:03.752
+!MESSAGE 11:52:03.387 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:05.273
+!MESSAGE 11:52:05.267 [pool-3-thread-8] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [didSave event]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:05.560
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:05.561
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:05.561
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:05.562
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:05.586
+!MESSAGE 11:52:05.366 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [C:\Users\HP\OneDrive\Documents\2024-2028\2026-2027\Odd Sem\SOA-SKILL\SKILL-3\UserRegistrationSystem\src\main\java\entity\User.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:06.108
+!MESSAGE 11:52:06.107 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:06.143
+!MESSAGE 11:52:06.138 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:06.144
+!MESSAGE 11:52:06.138 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:10.641
+!MESSAGE 11:52:10.630 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:10.642
+!MESSAGE 11:52:10.641 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:11.024
+!MESSAGE 11:52:11.021 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:12.769
+!MESSAGE 11:52:12.768 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:13.018
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:13.019
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:13.019
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:13.019
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:13.038
+!MESSAGE 11:52:12.772 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:13.572
+!MESSAGE 11:52:13.556 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:13.605
+!MESSAGE 11:52:13.605 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:13.621
+!MESSAGE 11:52:13.607 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.238
+!MESSAGE 11:52:45.237 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.374
+!MESSAGE 11:52:45.330 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.397
+!MESSAGE 11:52:45.389 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:45.674
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:45.675
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:45.675
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:52:45.675
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.710
+!MESSAGE 11:52:45.399 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.940
+!MESSAGE 11:52:45.876 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:52:45.942
+!MESSAGE 11:52:45.922 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:05.768
+!MESSAGE 11:52:46.078 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:05.769
+!MESSAGE 11:53:05.767 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:05.770
+!MESSAGE 11:53:05.767 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:05.775
+!MESSAGE 11:53:05.773 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:22.433
+!MESSAGE 11:53:22.416 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:34.930
+!MESSAGE 11:53:34.929 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.037
+!MESSAGE 11:53:35.036 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Start scanning affected files for types [com.jobportal.userregistration.controller.UserController]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:53:35.220
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:53:35.221
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:53:35.222
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:53:35.223
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.261
+!MESSAGE 11:53:35.260 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.273
+!MESSAGE 11:53:35.265 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.274
+!MESSAGE 11:53:35.266 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.437
+!MESSAGE 11:53:35.436 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.478
+!MESSAGE 11:53:35.471 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:35.597
+!MESSAGE 11:53:35.596 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/entity/User.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:36.492
+!MESSAGE 11:53:35.761 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:36.497
+!MESSAGE 11:53:36.497 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:47.237
+!MESSAGE 11:53:47.229 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:54.967
+!MESSAGE 11:53:47.239 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:53:54.969
+!MESSAGE 11:53:54.967 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:07.278
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:07.278
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:07.279
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:07.279
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.302
+!MESSAGE 11:54:07.301 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.313
+!MESSAGE 11:54:07.309 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.316
+!MESSAGE 11:54:07.315 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.319
+!MESSAGE 11:54:07.319 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.471
+!MESSAGE 11:54:07.470 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.472
+!MESSAGE 11:54:07.471 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:07.691
+!MESSAGE 11:54:07.691 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:11.488
+!MESSAGE 11:54:08.489 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:20.017
+!MESSAGE 11:54:20.014 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:31.420
+!MESSAGE 11:54:21.500 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:31.668
+!MESSAGE 11:54:31.447 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files, AST parse, chunk 0 for files: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:31.669
+!MESSAGE 11:54:31.667 [pool-3-thread-9] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/USerService.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:31.707
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:31.707
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:31.708
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:31.708
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:32.053
+!MESSAGE 11:54:31.782 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/USerService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:32.795
+!MESSAGE 11:54:32.167 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/USerService.java done in 5ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:40.675
+!MESSAGE 11:54:32.800 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/USerService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:40.706
+!MESSAGE 11:54:40.693 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:40.707
+!MESSAGE 11:54:40.696 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:40.708
+!MESSAGE 11:54:40.705 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:40.709
+!MESSAGE 11:54:40.708 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:40.894
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:40.894
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:40.894
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:54:40.894
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:41.200
+!MESSAGE 11:54:41.199 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:41.425
+!MESSAGE 11:54:41.241 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:54:41.426
+!MESSAGE 11:54:41.424 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:08.542
+!MESSAGE 11:54:54.055 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:08.542
+!MESSAGE 11:54:54.055 [pool-3-thread-10] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:08.682
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:08.683
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:08.683
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:08.684
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:08.716
+!MESSAGE 11:55:08.710 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:08.885
+!MESSAGE 11:55:08.825 [ForkJoinPool.commonPool-worker-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Removing and cleaning up name env for project file:/C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:08.885
+!MESSAGE 11:55:08.884 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:09.212
+!MESSAGE 11:55:09.078 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:26.461
+!MESSAGE 11:55:26.453 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.095
+!MESSAGE 11:55:44.076 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:44.302
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:44.303
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:44.304
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:55:44.304
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.335
+!MESSAGE 11:55:44.330 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.360
+!MESSAGE 11:55:44.360 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.371
+!MESSAGE 11:55:44.367 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.449
+!MESSAGE 11:55:44.373 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.491
+!MESSAGE 11:55:44.491 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:44.699
+!MESSAGE 11:55:44.694 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:55:45.505
+!MESSAGE 11:55:45.504 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:00.936
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:00.937
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:00.937
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:00.938
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:00.964
+!MESSAGE 11:56:00.721 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - scan java files, AST parse, chunk 0 for files: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:00.973
+!MESSAGE 11:56:00.973 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:00.983
+!MESSAGE 11:56:00.982 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:00.984
+!MESSAGE 11:56:00.982 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:01.174
+!MESSAGE 11:56:01.173 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:01.175
+!MESSAGE 11:56:01.173 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Creating name env for project 'UserRegistrationSystem'
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:02.276
+!MESSAGE 11:56:01.239 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:13.570
+!MESSAGE 11:56:13.569 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:13.577
+!MESSAGE 11:56:13.577 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:19.669
+!MESSAGE 11:56:17.560 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:19.669
+!MESSAGE 11:56:19.664 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:19.754
+!MESSAGE 11:56:19.743 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:19.754
+!MESSAGE 11:56:19.743 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:21.824
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:21.827
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:21.828
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:56:21.829
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:21.896
+!MESSAGE 11:56:21.894 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:41.192
+!MESSAGE 11:56:41.186 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:56:52.879
+!MESSAGE 11:56:52.878 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:00.930
+!MESSAGE 11:57:00.917 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:01.541
+!MESSAGE 11:57:01.541 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:14.210
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:14.211
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:14.211
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:14.211
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:14.229
+!MESSAGE 11:57:14.229 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:14.235
+!MESSAGE 11:57:14.232 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:14.605
+!MESSAGE 11:57:14.604 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:14.646
+!MESSAGE 11:57:14.645 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/repository/UserRepository.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:14.732
+!MESSAGE 11:57:14.732 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:16.196
+!MESSAGE 11:57:16.190 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:16.197
+!MESSAGE 11:57:16.196 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:16.465
+!MESSAGE 11:57:16.461 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:16.465
+!MESSAGE 11:57:16.463 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java done in 2ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.240
+!MESSAGE 11:57:18.240 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:18.509
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:18.509
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:18.509
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:18.510
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.529
+!MESSAGE 11:57:18.357 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [C:\Users\HP\OneDrive\Documents\2024-2028\2026-2027\Odd Sem\SOA-SKILL\SKILL-3\UserRegistrationSystem\src\main\java\com\jobportal\userregistration\dto\RegistrationRequest.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.530
+!MESSAGE 11:57:18.529 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.631
+!MESSAGE 11:57:18.630 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.656
+!MESSAGE 11:57:18.635 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:18.656
+!MESSAGE 11:57:18.654 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:19.097
+!MESSAGE 11:57:19.096 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:20.989
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:20.990
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:20.991
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:20.992
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:21.053
+!MESSAGE 11:57:21.044 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/META-INF/maven/com.jobportal/user-registration-system/pom.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:21.168
+!MESSAGE 11:57:21.168 [ForkJoinPool.commonPool-worker-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Removing and cleaning up name env for project file:/C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:21.562
+!MESSAGE 11:57:21.561 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:26.161
+!MESSAGE 11:57:21.637 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:26.161
+!MESSAGE 11:57:21.646 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:26.162
+!MESSAGE 11:57:21.646 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:27.097
+!MESSAGE 11:57:27.093 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:27.354
+!MESSAGE 11:57:27.352 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:27.354
+!MESSAGE 11:57:27.352 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:29.193
+!MESSAGE 11:57:29.192 [pool-3-thread-11] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [didSave event]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:29.410
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:29.411
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:29.412
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:29.412
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:29.539
+!MESSAGE 11:57:29.435 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.461
+!MESSAGE 11:57:29.971 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.462
+!MESSAGE 11:57:29.971 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.462
+!MESSAGE 11:57:29.975 [pool-3-thread-11] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/RegistrationRequest.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:41.675
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:41.676
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:41.676
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:41.677
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.704
+!MESSAGE 11:57:41.699 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.705
+!MESSAGE 11:57:41.705 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:41.807
+!MESSAGE 11:57:41.806 [ForkJoinPool.commonPool-worker-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Removing and cleaning up name env for project file:/C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:42.200
+!MESSAGE 11:57:41.812 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Creating name env for project 'UserRegistrationSystem'
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:42.201
+!MESSAGE 11:57:42.200 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:49.818
+!MESSAGE 11:57:42.858 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:49.818
+!MESSAGE 11:57:42.858 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:49.819
+!MESSAGE 11:57:49.815 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:50.168
+!MESSAGE 11:57:50.167 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:50.169
+!MESSAGE 11:57:50.167 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:52.138
+!MESSAGE 11:57:52.105 [pool-6-thread-1] INFO  o.s.i.v.b.i.c.IndexCacheOnDiscDeltaBased - compacting...
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:52.140
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:52.142
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:52.144
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:57:52.145
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:52.187
+!MESSAGE 11:57:52.186 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Start scanning affected files for types [com.jobportal.userregistration.dto.LoginRequest]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:57:52.204
+!MESSAGE 11:57:52.203 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/com/jobportal/userregistration/dto/LoginRequest.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:01.503
+!MESSAGE 11:57:52.837 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:01.503
+!MESSAGE 11:57:52.853 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:01.503
+!MESSAGE 11:57:58.973 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:03.504
+!MESSAGE 11:58:03.168 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:03.672
+!MESSAGE 11:58:03.510 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:05.632
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:05.634
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:05.636
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:05.637
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:05.722
+!MESSAGE 11:58:05.622 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - Finished scanning affected files [C:\Users\HP\OneDrive\Documents\2024-2028\2026-2027\Odd Sem\SOA-SKILL\SKILL-3\UserRegistrationSystem\src\main\java\com\jobportal\userregistration\exception\DuplicateUserException.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:15.013
+!MESSAGE 11:58:08.076 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/DuplicateUserException.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:15.019
+!MESSAGE 11:58:15.018 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:16.641
+!MESSAGE 11:58:16.641 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 2
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:17.278
+!MESSAGE 11:58:17.277 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:19.182
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:19.184
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:19.185
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:19.186
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:19.255
+!MESSAGE 11:58:17.289 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:19.257
+!MESSAGE 11:58:19.245 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/application.properties, file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/target/classes/com/jobportal/userregistration/service/UserService.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:25.326
+!MESSAGE 11:58:25.322 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/service/UserService.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:28.381
+!MESSAGE 11:58:28.380 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:29.879
+!MESSAGE 11:58:29.877 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 2
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:30.805
+!MESSAGE 11:58:30.358 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:30.806
+!MESSAGE 11:58:30.804 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:30.816
+!MESSAGE 11:58:30.815 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:32.933
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:32.935
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:32.936
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:32.938
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:33.542
+!MESSAGE 11:58:33.541 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:33.745
+!MESSAGE 11:58:33.736 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:36.443
+!MESSAGE 11:58:36.442 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:36.443
+!MESSAGE 11:58:36.442 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:36.443
+!MESSAGE 11:58:36.442 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/security/SecurityConfig.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:37.752
+!MESSAGE 11:58:37.752 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:37.759
+!MESSAGE 11:58:37.755 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:39.671
+!MESSAGE 11:58:39.669 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:39.677
+!MESSAGE 11:58:39.674 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:39.746
+!MESSAGE 11:58:39.745 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:41.470
+!MESSAGE 11:58:39.751 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:41.722
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:41.724
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:41.725
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:41.726
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:42.473
+!MESSAGE 11:58:42.115 [pool-6-thread-1] INFO  o.s.i.v.b.j.utils.SpringIndexerJava - additional reconciling with complete index triggered for: [C:\Users\HP\OneDrive\Documents\2024-2028\2026-2027\Odd Sem\SOA-SKILL\SKILL-3\UserRegistrationSystem\src\main\java\com\jobportal\userregistration\controller\UserController.java]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:42.475
+!MESSAGE 11:58:42.472 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:42.505
+!MESSAGE 11:58:42.477 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:47.567
+!MESSAGE 11:58:47.546 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:47.568
+!MESSAGE 11:58:47.553 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:47.569
+!MESSAGE 11:58:47.553 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:48.812
+!MESSAGE 11:58:48.809 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:48.812
+!MESSAGE 11:58:48.811 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:48.813
+!MESSAGE 11:58:48.811 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:50.814
+!MESSAGE 11:58:48.814 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:52.685
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:52.686
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:52.687
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-08-13 11:58:52.689
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:52.817
+!MESSAGE 11:58:50.831 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java done in 61ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 11:58:53.498
+!MESSAGE 11:58:53.497 [pool-3-thread-12] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 12:01:34.904
+!MESSAGE 12:01:34.893 [pool-5-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/exception/GlobalExceptionHandler.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 12:01:36.913
+!MESSAGE 12:01:36.912 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Closed: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 12:01:36.996
+!MESSAGE 12:01:36.944 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/UserRegistrationSystemApplication.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 12:01:37.076
+!MESSAGE 12:01:37.027 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Closed: file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/controller/UserController.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-08-13 12:01:37.107
+!MESSAGE 12:01:37.087 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///C:/Users/HP/OneDrive/Documents/2024-2028/2026-2027/Odd%20Sem/SOA-SKILL/SKILL-3/UserRegistrationSystem/src/main/java/com/jobportal/userregistration/dto/LoginRequest.java

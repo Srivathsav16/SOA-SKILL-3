@@ -1,0 +1,5 @@
+package com.jobportal.userregistration.repository;
+
+public class UserRepository {
+
+}
